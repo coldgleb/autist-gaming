@@ -45,6 +45,7 @@
 | [RNGdle](https://rngdle.com) | Короткая игра с коллекционированием находок разной редкости. |
 | [Longshots](https://longshots.app/) | Футбольный аналог Krillion с результатом в ярдах. |
 | [Formullion](https://formudle.com/formullion) | Гоночный аналог Krillion. |
+| [Wonderhop](https://wonderhop.io) | да чет типа криллиона, но 4 штуки на одном сайте. самое редкое/самое частое/самое старое/самое новое |
 
 ## География и угадывание мест
 
